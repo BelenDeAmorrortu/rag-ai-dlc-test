@@ -1,0 +1,29 @@
+[project]
+name = "rag-assistant-backend"
+version = "0.1.0"
+description = "RAG learning project — document ingestion and chat API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.12",
+    "sqlalchemy>=2.0.36",
+    "pydantic-settings>=2.6.0",
+    "pdfplumber>=0.11.0",
+    "pytesseract>=0.3.13",
+    "pdf2image>=1.17.0",
+    "sentence-transformers>=3.3.0",
+    "pinecone>=5.0.0",
+    "httpx>=0.28.0",
+    "google-genai>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
